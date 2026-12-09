@@ -12,6 +12,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 safe-outputs:
   create-pull-request:
     title-prefix: "[mona] "
@@ -32,12 +33,14 @@ making changes.
 Use `web-fetch` to read:
 - GitHub Blog: https://github.blog/latest/
 - GitHub Changelog: https://github.blog/changelog/
+- Awesome Copilot workflows: https://awesome-copilot.github.com/workflows/
 
 Update only `site/content/github-info.md`. Add concise, practical, verified
 updates that help developers learn GitHub faster. Preserve the existing
 editorial focus, avoid duplicating covered information, and identify the
-GitHub Blog or GitHub Changelog as the source for each relevant update. Do not
-invent details or treat unavailable sources as evidence.
+GitHub Blog, GitHub Changelog, or Awesome Copilot workflows as the source for
+each relevant update. Do not invent details or treat unavailable sources as
+evidence.
 
 If a source is unavailable or the evidence is insufficient, do not make an
 unsupported change; use `report_incomplete` when blocked. If there are no
