@@ -1,4 +1,7 @@
 {
+  "files.associations": {
+    ".github/workflows/update-github-info.lock.yml": "plaintext"
+  },
   "task.allowAutomaticTasks": "on",
   "terminal.integrated.defaultLocation": "editor"
 }
