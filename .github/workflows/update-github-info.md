@@ -3,6 +3,7 @@ name: update-github-info
 description: Draft practical GitHub Info website updates from official GitHub sources for Mona to review.
 intent: Keep Mona's GitHub Info website useful with concise, verified updates about GitHub.
 model-routing: false
+model: gpt-6-luna
 on:
   workflow_dispatch:
   schedule: daily
